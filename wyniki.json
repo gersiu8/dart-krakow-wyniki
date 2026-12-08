@@ -70,8 +70,19 @@
  ],
  "date": "14.12.2026",
  "place": "Hala Centralna, Kraków",
- "res": {},
+ "res": {
+  "a1|a4": {
+   "ids": [
+    "a1",
+    "a4"
+   ],
+   "s": [
+    2,
+    null
+   ]
+  }
+ },
  "ko": {},
  "pinHash": "42eef16261205ca17bd8a35d65cd0fe03def051716ef7ba6551b53c0f09081b7",
- "ts": 1796745306116
+ "ts": 1796745620503
 }
