@@ -1,0 +1,76 @@
+{
+ "players": [
+  {
+   "id": "a1",
+   "name": "Adam",
+   "g": "A",
+   "paid": false
+  },
+  {
+   "id": "a2",
+   "name": "Mariusz",
+   "g": "A",
+   "paid": false
+  },
+  {
+   "id": "a3",
+   "name": "Tomek",
+   "g": "A",
+   "paid": false
+  },
+  {
+   "id": "a4",
+   "name": "Michał",
+   "g": "A",
+   "paid": false
+  },
+  {
+   "id": "b1",
+   "name": "Mateusz",
+   "g": "B",
+   "paid": false
+  },
+  {
+   "id": "b2",
+   "name": "Wiktor",
+   "g": "B",
+   "paid": false
+  },
+  {
+   "id": "b3",
+   "name": "Grzesiek",
+   "g": "B",
+   "paid": false
+  },
+  {
+   "id": "b4",
+   "name": "Karol",
+   "g": "B",
+   "paid": false
+  },
+  {
+   "id": "b5",
+   "name": "Marcin",
+   "g": "B",
+   "paid": false
+  }
+ ],
+ "game": 501,
+ "legsG": 2,
+ "legsKO": 2,
+ "legsF": 3,
+ "entry": 100,
+ "pct": [
+  40,
+  25,
+  18,
+  11,
+  6
+ ],
+ "date": "",
+ "place": "",
+ "res": {},
+ "ko": {},
+ "pinHash": "42eef16261205ca17bd8a35d65cd0fe03def051716ef7ba6551b53c0f09081b7",
+ "ts": 1796742771197
+}
