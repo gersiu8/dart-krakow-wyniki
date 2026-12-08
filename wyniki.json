@@ -56,7 +56,7 @@
   }
  ],
  "game": 501,
- "legsG": 3,
+ "legsG": 2,
  "legsKO": 2,
  "legsF": 3,
  "entry": 100,
@@ -72,5 +72,5 @@
  "res": {},
  "ko": {},
  "pinHash": "42eef16261205ca17bd8a35d65cd0fe03def051716ef7ba6551b53c0f09081b7",
- "ts": 1796742859242
+ "ts": 1796742873478
 }
