@@ -11,19 +11,19 @@
    "id": "a2",
    "name": "Mariusz",
    "g": "A",
-   "paid": false
+   "paid": true
   },
   {
    "id": "a3",
    "name": "Tomek",
    "g": "A",
-   "paid": false
+   "paid": true
   },
   {
    "id": "a4",
    "name": "Michał",
    "g": "A",
-   "paid": false
+   "paid": true
   },
   {
    "id": "b1",
@@ -80,5 +80,5 @@
  "res": {},
  "ko": {},
  "pinHash": "42eef16261205ca17bd8a35d65cd0fe03def051716ef7ba6551b53c0f09081b7",
- "ts": 1797080211114
+ "ts": 1797080213252
 }
