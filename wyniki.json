@@ -48,13 +48,13 @@
    "id": "b4",
    "name": "Karol",
    "g": "B",
-   "paid": false
+   "paid": true
   },
   {
    "id": "b5",
    "name": "Marcin",
    "g": "B",
-   "paid": false
+   "paid": true
   },
   {
    "id": "pmxkf4o1y",
@@ -80,5 +80,5 @@
  "res": {},
  "ko": {},
  "pinHash": "42eef16261205ca17bd8a35d65cd0fe03def051716ef7ba6551b53c0f09081b7",
- "ts": 1797080215603
+ "ts": 1797080217028
 }
